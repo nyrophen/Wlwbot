@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 BOT_TOKEN = getenv("BOT_TOKEN")
-TARGET_CHANNEL_ID = "@testrepostovwlw"  # Замени на ID своего канала (или "@username_kanala")
+TARGET_CHANNEL_ID = "@wlw_squad"  # Замени на ID своего канала (или "@username_kanala")
 ALBUM_FLUSH_DELAY = 0.6
 
 if not BOT_TOKEN:
